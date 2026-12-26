@@ -37,4 +37,4 @@ For court, HR, insurance, landlord or police files, the free script is not enoug
 
 MIT
 
-See also: [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf) (Android texts), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf).
+See also: [instagram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/instagram-chat-to-pdf) (Instagram and Messenger), [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf) (Android texts), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf).
